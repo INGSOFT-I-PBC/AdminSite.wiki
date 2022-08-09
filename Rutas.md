@@ -1,0 +1,1 @@
+Esta sección tendrá la descripción de las rutas, el formato y cómo se declaran nuevas rutas.
